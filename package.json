@@ -1,0 +1,13 @@
+{
+  "name": "cc-memview",
+  "version": "0.1.0",
+  "description": "Browse and search Claude Code's persistent memory files across all projects",
+  "private": true,
+  "bin": {
+    "memview": "./bin/memview.js"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  }
+}
